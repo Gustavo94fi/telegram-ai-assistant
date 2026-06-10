@@ -17,3 +17,9 @@ venv/
 # Local data
 *.db
 *.sqlite3
+
+# Local demo/recording assets (mockup, not the real product)
+demo/
+
+# Local tooling config (preview server, etc.)
+.claude/
