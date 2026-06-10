@@ -1,0 +1,19 @@
+# Secrets
+.env
+
+# Spanish docs (public repo is English-only)
+CLAUDE.md
+analisis.md
+ROADMAP.md
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Local data
+*.db
+*.sqlite3
